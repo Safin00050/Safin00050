@@ -1,0 +1,254 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 285" width="900" height="285" role="img" aria-label="Safin Sheikh - Web3 Builder and Blockchain Analyst">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="55%" stop-color="#0F1626"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+
+    <linearGradient id="topLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#F97316" stop-opacity="0.85"/>
+      <stop offset="70%" stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="orbOrange" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.30"/>
+      <stop offset="55%" stop-color="#EA580C" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orbIndigo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#38BDF8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FB923C" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#F97316" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="48%" stop-color="#F8FAFC"/>
+      <stop offset="72%" stop-color="#FDBA74"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+
+    <linearGradient id="ringOrange" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FB923C"/>
+      <stop offset="50%" stop-color="#F97316" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+
+    <linearGradient id="ringCyan" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#FB923C"/>
+    </linearGradient>
+
+    <linearGradient id="sheenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#334155" opacity="0.45"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="898" height="283" rx="18"/>
+    </clipPath>
+
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+
+      .orb-a { animation: driftA 9s ease-in-out infinite alternate; transform-origin: 730px 95px; }
+      .orb-b { animation: driftB 11s ease-in-out infinite alternate; transform-origin: 170px 250px; }
+      .sheen { animation: sheenSweep 8s ease-in-out infinite; }
+      .ping { animation: pingRing 2.2s cubic-bezier(0, 0, 0.2, 1) infinite; transform-origin: 64px 48px; }
+      .spin-cw { animation: spinCW 34s linear infinite; transform-origin: 720px 143px; }
+      .spin-ccw { animation: spinCCW 20s linear infinite; transform-origin: 720px 143px; }
+      .spin-fast { animation: spinCW 13s linear infinite; transform-origin: 720px 143px; }
+      .core-pulse { animation: corePulse 3.4s ease-in-out infinite; transform-origin: 720px 143px; }
+
+      .packet-1 { stroke-dasharray: 12 88; animation: flowIn 2.6s linear infinite; }
+      .packet-2 { stroke-dasharray: 12 88; animation: flowIn 2.6s linear 0.65s infinite; }
+      .packet-3 { stroke-dasharray: 12 88; animation: flowIn 2.6s linear 1.3s infinite; }
+      .packet-4 { stroke-dasharray: 12 88; animation: flowIn 2.6s linear 1.95s infinite; }
+
+      .node-blink-1 { animation: nodePulse 2.6s ease-in-out infinite; }
+      .node-blink-2 { animation: nodePulse 2.6s ease-in-out 0.65s infinite; }
+      .node-blink-3 { animation: nodePulse 2.6s ease-in-out 1.3s infinite; }
+      .node-blink-4 { animation: nodePulse 2.6s ease-in-out 1.95s infinite; }
+
+      @keyframes driftA {
+        0% { transform: translate(0px, 0px) scale(1); }
+        100% { transform: translate(-24px, 18px) scale(1.08); }
+      }
+      @keyframes driftB {
+        0% { transform: translate(0px, 0px) scale(1); }
+        100% { transform: translate(28px, -16px) scale(1.06); }
+      }
+      @keyframes sheenSweep {
+        0% { transform: translateX(-280px) skewX(-20deg); opacity: 0; }
+        15% { opacity: 1; }
+        55% { transform: translateX(1080px) skewX(-20deg); opacity: 1; }
+        65% { opacity: 0; }
+        100% { transform: translateX(1080px) skewX(-20deg); opacity: 0; }
+      }
+      @keyframes pingRing {
+        0% { transform: scale(1); opacity: 0.85; }
+        75%, 100% { transform: scale(2.6); opacity: 0; }
+      }
+      @keyframes spinCW {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes spinCCW {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      @keyframes corePulse {
+        0%, 100% { transform: scale(0.95); opacity: 0.8; }
+        50% { transform: scale(1.08); opacity: 1; }
+      }
+      @keyframes flowIn {
+        from { stroke-dashoffset: 100; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes nodePulse {
+        0%, 100% { opacity: 0.72; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <!-- Base Obsidian Glass Surface -->
+  <rect x="1" y="1" width="898" height="283" rx="18" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="1.5"/>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Dot Matrix Grid -->
+    <rect x="0" y="0" width="900" height="285" fill="url(#dotGrid)"/>
+
+    <!-- Breathing Ambient Orbs -->
+    <circle class="orb-a" cx="730" cy="95" r="245" fill="url(#orbOrange)"/>
+    <circle class="orb-b" cx="170" cy="255" r="230" fill="url(#orbIndigo)"/>
+
+    <!-- Soft Sheen Sweep -->
+    <rect class="sheen" x="0" y="-20" width="180" height="330" fill="url(#sheenGrad)"/>
+
+    <!-- Subtle Divider Vertical Glow -->
+    <line x1="548" y1="30" x2="548" y2="255" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 5" opacity="0.7"/>
+  </g>
+
+  <!-- Luminous Top Edge Highlight -->
+  <line x1="70" y1="1.5" x2="830" y2="1.5" stroke="url(#topLine)" stroke-width="1.5"/>
+
+  <!-- LEFT COLUMN: Identity & Focus -->
+  <!-- Live Status Pill -->
+  <rect x="46" y="34" width="224" height="28" rx="14" fill="#0F172A" fill-opacity="0.9" stroke="#1E293B" stroke-width="1"/>
+  <circle class="ping" cx="64" cy="48" r="4.2" fill="#22C55E"/>
+  <circle cx="64" cy="48" r="3.8" fill="#22C55E"/>
+  <text x="78" y="52" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.1" fill="#CBD5E1">ACTIVE · VERIFIABLE WEB3</text>
+
+  <!-- Main Name -->
+  <text x="46" y="114" class="sans" font-size="44" font-weight="800" letter-spacing="-1.1" fill="url(#nameGrad)">Safin Sheikh</text>
+
+  <!-- Handle & Location -->
+  <text x="46" y="143" class="mono" font-size="13.5">
+    <tspan fill="#FB923C" font-weight="600">@Safin00050</tspan>
+    <tspan fill="#475569">  ·  </tspan>
+    <tspan fill="#94A3B8">Dhaka, Bangladesh</tspan>
+  </text>
+
+  <!-- Subtitle -->
+  <text x="46" y="180" class="sans" font-size="15.5" font-weight="600" fill="#E2E8F0">Web3 Builder, Blockchain Analyst &amp; Content Writer</text>
+  <text x="46" y="203" class="sans" font-size="13.5" font-weight="400" fill="#94A3B8">Building zkTLS proof pipelines and autonomous agent commerce tools.</text>
+
+  <!-- Tech Domain Pills -->
+  <g transform="translate(46, 226)">
+    <rect x="0" y="0" width="120" height="28" rx="14" fill="#131C2E" stroke="#293548" stroke-width="1"/>
+    <circle cx="16" cy="14" r="3.5" fill="#F97316"/>
+    <text x="27" y="18.2" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">Primus zkTLS</text>
+
+    <rect x="130" y="0" width="154" height="28" rx="14" fill="#131C2E" stroke="#293548" stroke-width="1"/>
+    <circle cx="146" cy="14" r="3.5" fill="#38BDF8"/>
+    <text x="157" y="18.2" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">GenLayer Contracts</text>
+
+    <rect x="294" y="0" width="130" height="28" rx="14" fill="#131C2E" stroke="#293548" stroke-width="1"/>
+    <circle cx="310" cy="14" r="3.5" fill="#818CF8"/>
+    <text x="321" y="18.2" class="sans" font-size="12" font-weight="600" fill="#E2E8F0">Web3 Research</text>
+  </g>
+
+  <!-- RIGHT COLUMN: Animated zkTLS Verification Constellation -->
+  <g>
+    <!-- Static Base Flow Tracks -->
+    <path d="M 622 68 Q 666 96 696 124" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+    <path d="M 818 68 Q 774 96 744 124" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+    <path d="M 622 218 Q 666 190 696 162" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+    <path d="M 818 218 Q 774 190 744 162" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+
+    <!-- Animated Glowing Signal Packets -->
+    <path class="packet-1" d="M 622 68 Q 666 96 696 124" fill="none" stroke="#F97316" stroke-width="2" stroke-linecap="round"/>
+    <path class="packet-2" d="M 818 68 Q 774 96 744 124" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+    <path class="packet-3" d="M 622 218 Q 666 190 696 162" fill="none" stroke="#818CF8" stroke-width="2" stroke-linecap="round"/>
+    <path class="packet-4" d="M 818 218 Q 774 190 744 162" fill="none" stroke="#22C55E" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Outer Rotating Orbital Ring -->
+    <g class="spin-cw">
+      <circle cx="720" cy="143" r="88" fill="none" stroke="#334155" stroke-width="1.2" stroke-dasharray="4 7"/>
+      <circle cx="720" cy="55" r="3.2" fill="#FB923C"/>
+      <circle cx="720" cy="231" r="2.8" fill="#38BDF8"/>
+    </g>
+
+    <!-- Middle Counter-Rotating Gradient Arc -->
+    <g class="spin-ccw">
+      <circle cx="720" cy="143" r="68" fill="none" stroke="url(#ringOrange)" stroke-width="2" stroke-dasharray="115 55 45 55" stroke-linecap="round"/>
+    </g>
+
+    <!-- Inner Precision Ring -->
+    <g class="spin-fast">
+      <circle cx="720" cy="143" r="49" fill="none" stroke="url(#ringCyan)" stroke-width="1.5" stroke-dasharray="60 32" stroke-linecap="round"/>
+    </g>
+
+    <!-- Pulsing Core Aura -->
+    <circle class="core-pulse" cx="720" cy="143" r="42" fill="url(#coreGlow)"/>
+
+    <!-- Center Cryptographic Hexagon Seal -->
+    <polygon points="720,113 746,128 746,158 720,173 694,158 694,128" fill="#0B1120" stroke="#F97316" stroke-width="1.8"/>
+    <polygon points="720,119 740,131 740,155 720,167 700,155 700,131" fill="#131C2E" stroke="#FB923C" stroke-opacity="0.35" stroke-width="1"/>
+    <!-- Crisp Proof Checkmark Inside Core -->
+    <path d="M 711 143.5 L 717.5 150 L 730 136" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Four Pipeline Stage Nodes -->
+    <g class="node-blink-1">
+      <rect x="572" y="42" width="90" height="26" rx="13" fill="#0F172A" stroke="#F97316" stroke-opacity="0.55" stroke-width="1"/>
+      <circle cx="586" cy="55" r="3.2" fill="#F97316"/>
+      <text x="596" y="58.8" class="mono" font-size="10.2" font-weight="600" fill="#F8FAFC">OBSERVE</text>
+    </g>
+
+    <g class="node-blink-2">
+      <rect x="780" y="42" width="84" height="26" rx="13" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1"/>
+      <circle cx="794" cy="55" r="3.2" fill="#38BDF8"/>
+      <text x="804" y="58.8" class="mono" font-size="10.2" font-weight="600" fill="#F8FAFC">VERIFY</text>
+    </g>
+
+    <g class="node-blink-3">
+      <rect x="572" y="218" width="86" height="26" rx="13" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1"/>
+      <circle cx="586" cy="231" r="3.2" fill="#818CF8"/>
+      <text x="596" y="234.8" class="mono" font-size="10.2" font-weight="600" fill="#F8FAFC">DECIDE</text>
+    </g>
+
+    <g class="node-blink-4">
+      <rect x="780" y="218" width="84" height="26" rx="13" fill="#0F172A" stroke="#22C55E" stroke-opacity="0.55" stroke-width="1"/>
+      <circle cx="794" cy="231" r="3.2" fill="#22C55E"/>
+      <text x="804" y="234.8" class="mono" font-size="10.2" font-weight="600" fill="#F8FAFC">RECORD</text>
+    </g>
+  </g>
+</svg>

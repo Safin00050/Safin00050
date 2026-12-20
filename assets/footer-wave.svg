@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 92" width="900" height="92" role="img" aria-label="Safin Sheikh Footer">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#090D16"/>
+    </linearGradient>
+    <linearGradient id="waveOrange" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#FB923C" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0.32"/>
+    </linearGradient>
+    <linearGradient id="waveIndigo" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.24"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.24"/>
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect x="1" y="1" width="898" height="90" rx="16"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .wave-slow { animation: waveSlide 15s linear infinite; }
+      .wave-fast { animation: waveSlide 10s linear infinite; }
+      .dot-a { animation: floatDot 4.5s ease-in-out infinite; }
+      .dot-b { animation: floatDot 5.2s ease-in-out 1.4s infinite; }
+      .dot-c { animation: floatDot 4.8s ease-in-out 2.6s infinite; }
+      @keyframes waveSlide {
+        from { transform: translateX(0px); }
+        to { transform: translateX(-900px); }
+      }
+      @keyframes floatDot {
+        0%, 100% { transform: translateY(0px); opacity: 0.3; }
+        50% { transform: translateY(-9px); opacity: 0.9; }
+      }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="90" rx="16" fill="url(#footBg)" stroke="#1E293B" stroke-width="1.3"/>
+
+  <g clip-path="url(#footClip)">
+    <!-- Back Wave (seamless 1800px period) -->
+    <g class="wave-slow">
+      <path d="M 0 54 Q 225 22 450 54 T 900 54 T 1350 54 T 1800 54 L 1800 94 L 0 94 Z" fill="url(#waveIndigo)"/>
+    </g>
+
+    <!-- Front Wave (seamless 1800px period) -->
+    <g class="wave-fast">
+      <path d="M 0 64 Q 225 90 450 64 T 900 64 T 1350 64 T 1800 64 L 1800 94 L 0 94 Z" fill="url(#waveOrange)"/>
+    </g>
+
+    <!-- Subtle Floating Glow Particles -->
+    <circle class="dot-a" cx="145" cy="34" r="2.2" fill="#FB923C"/>
+    <circle class="dot-b" cx="450" cy="24" r="2" fill="#38BDF8"/>
+    <circle class="dot-c" cx="760" cy="36" r="2.2" fill="#818CF8"/>
+  </g>
+
+  <!-- Centered Caption -->
+  <text x="450" y="51" text-anchor="middle" class="mono" font-size="12" font-weight="600" letter-spacing="0.8" fill="#CBD5E1">
+    Safin Sheikh  <tspan fill="#F97316">·</tspan>  Web3 Builder &amp; Blockchain Analyst  <tspan fill="#38BDF8">·</tspan>  Dhaka, Bangladesh
+  </text>
+</svg>
