@@ -4,9 +4,7 @@
 
 <br />
 
-<a href="https://github.com/Safin00050">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3200&pause=1100&color=FB923C&center=true&vCenter=true&width=720&height=34&lines=Building+proof-gated+Web3+apps+with+Primus+zkTLS;Designing+autonomous+escrow+%26+dispute+layers+on+GenLayer;Blockchain+analyst+%26+Web3+content+writer+from+Dhaka;Shipping+verifiable+full-stack+tools+open+to+review" alt="Typing animation" />
-</a>
+<a href="https://github.com/Safin00050"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3200&pause=1100&color=FB923C&center=true&vCenter=true&width=720&height=34&lines=Building+proof-gated+Web3+apps+with+Primus+zkTLS;Designing+autonomous+escrow+%26+dispute+layers+on+GenLayer;Blockchain+analyst+%26+Web3+content+writer+from+Dhaka;Shipping+verifiable+full-stack+tools+open+to+review" alt="Typing animation" /></a>
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=Safin00050&label=PROFILE+VIEWS&color=F97316&style=for-the-badge" alt="Profile views" />
@@ -29,14 +27,14 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Safin00050/gatenote"><strong>GateNote</strong></a> &nbsp;·&nbsp; <a href="https://gatenote75.vercel.app"><strong>Live App ↗</strong></a>
+      <a href="https://github.com/Safin00050/gatenote"><strong>GateNote</strong></a> &nbsp;·&nbsp; <a href="https://gatenote75.vercel.app"><strong>Live Demo</strong></a>
       <br /><br />
       Proof-gated notes and decision logs built with <strong>Primus Labs zkTLS</strong>. Every note fetches a live HTTPS feed through <code>proxytls</code>, verifies the attestor ECDSA signature against <code>PADO_ADDRESS</code>, checks numeric and freshness limits, and seals a re-verifiable SHA-256 receipt on Vercel Blob.
       <br /><br />
       <sub><code>Primus zkTLS</code> · <code>Node.js</code> · <code>EIP-6963</code> · <code>Vercel Blob</code></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Safin00050/AGENTDEAL"><strong>AgentDeal</strong></a> &nbsp;·&nbsp; <a href="https://github.com/Safin00050/AGENTDEAL-web"><strong>Web App ↗</strong></a>
+      <a href="https://github.com/Safin00050/AGENTDEAL"><strong>AgentDeal</strong></a> &nbsp;·&nbsp; <a href="https://github.com/Safin00050/AGENTDEAL-web"><strong>Web Platform</strong></a>
       <br /><br />
       Autonomous contract adjudicator, escrow, and evidence layer for agent-to-agent commerce on <strong>GenLayer</strong>. Structures discovery, escrow, delivery evidence, consensus adjudication, settlement, and reputation into one programmable lifecycle.
       <br /><br />
@@ -85,11 +83,9 @@
 ### GitHub Activity
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Safin00050&show_icons=true&hide_rank=true&bg_color=0B0F19&title_color=FB923C&icon_color=38BDF8&text_color=CBD5E1&border_color=1E293B&border_radius=12" alt="Safin00050 GitHub Stats" />
-  &nbsp;
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Safin00050&layout=compact&langs_count=6&bg_color=0B0F19&title_color=FB923C&text_color=CBD5E1&border_color=1E293B&border_radius=12" alt="Safin00050 Top Languages" />
+  <img width="320" src="https://github-readme-stats.vercel.app/api?username=Safin00050&show_icons=true&hide_rank=true&bg_color=0B0F19&title_color=FB923C&icon_color=38BDF8&text_color=CBD5E1&border_color=1E293B&border_radius=12" alt="Safin00050 GitHub Stats" />&nbsp;&nbsp;<img width="364" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Safin00050&layout=compact&langs_count=6&bg_color=0B0F19&title_color=FB923C&text_color=CBD5E1&border_color=1E293B&border_radius=12" alt="Safin00050 Top Languages" />
   <br /><br />
-  <img height="175" src="https://streak-stats.demolab.com/?user=Safin00050&background=0B0F19&border=1E293B&ring=F97316&fire=FB923C&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=FB923C&sideLabels=94A3B8&dates=64748B&border_radius=12" alt="Safin00050 Contribution Streak" />
+  <img width="480" src="https://streak-stats.demolab.com/?user=Safin00050&background=0B0F19&border=1E293B&ring=F97316&fire=FB923C&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=FB923C&sideLabels=94A3B8&dates=64748B&border_radius=12" alt="Safin00050 Contribution Streak" />
 </div>
 
 <br />
@@ -97,13 +93,7 @@
 ### Contact
 
 <div align="center">
-  <a href="https://discord.com/channels/@me" title="Add 0xsafin on Discord">
-    <img src="./assets/contact-discord.svg" alt="Discord: 0xsafin" width="365" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://t.me/BDsafin" title="Message @BDsafin on Telegram">
-    <img src="./assets/contact-telegram.svg" alt="Telegram: @BDsafin" width="365" />
-  </a>
+  <a href="https://discord.com/channels/@me" title="Add 0xsafin on Discord"><img src="./assets/contact-discord.svg" alt="Discord: 0xsafin" width="365" /></a>&nbsp;&nbsp;<a href="https://t.me/BDsafin" title="Message @BDsafin on Telegram"><img src="./assets/contact-telegram.svg" alt="Telegram: @BDsafin" width="365" /></a>
 </div>
 
 <br />
